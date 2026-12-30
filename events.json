@@ -39,6 +39,30 @@
       "elig": "전국민"
     },
     {
+      "id": "kocca",
+      "tier": "boss",
+      "title": "한국콘텐츠진흥원(KOCCA) SNS 이용 만족도·정책사업 체감도 조사",
+      "reward": "네이버페이 포인트 1만원권 (250명 추첨)",
+      "value": 10000,
+      "xp": 180,
+      "deadline": "2026-12-30",
+      "hint": "",
+      "url": "https://form.naver.com/response/9y1ZKj5HJeS",
+      "elig": "전국민"
+    },
+    {
+      "id": "seoul24",
+      "tier": "boss",
+      "title": "서울특별시 「오늘밤 서울은?」 온라인 이벤트 3종",
+      "reward": "치킨·피자 세트 30명 + 쿠폰 450명 (총 480명)",
+      "value": 20000,
+      "xp": 200,
+      "deadline": "2026-12-31",
+      "hint": "",
+      "url": "https://campaign.daum-kg.net/seoul24open",
+      "elig": "전국민"
+    },
+    {
       "id": "gun",
       "tier": "goblin",
       "title": "군산시 2026 공식 홍보채널 만족도 조사",
@@ -228,6 +252,42 @@
       "deadline": "2027-01-08",
       "hint": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+      "elig": "전국민"
+    },
+    {
+      "id": "han2",
+      "tier": "slime",
+      "title": "국립한글박물관 《한박웃음》 12월호 참여행사 ② 짝맞추기",
+      "reward": "메가MGC커피 3,000원권 (20명 추첨)",
+      "value": 3000,
+      "xp": 80,
+      "deadline": "2026-12-31",
+      "hint": "",
+      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_2.html",
+      "elig": "전국민"
+    },
+    {
+      "id": "gmbike",
+      "tier": "slime",
+      "title": "광명시 공공자전거 '광명이' 만족도 조사",
+      "reward": "모바일 커피 쿠폰 (50명 추첨)",
+      "value": 4500,
+      "xp": 80,
+      "deadline": "2026-12-31",
+      "hint": "",
+      "url": "https://form.naver.com/response/CYkx3TaltTQ",
+      "elig": "타지역 가능"
+    },
+    {
+      "id": "i815",
+      "tier": "slime",
+      "title": "독립기념관 웹진 Vol.442 독립 타임라인을 맞춰라!",
+      "reward": "커피 기프티콘 (10명 추첨)",
+      "value": 4500,
+      "xp": 80,
+      "deadline": "2027-01-22",
+      "hint": "정답: ②-③-① (2·8독립선언→신규식·쑨원 회담→이봉창 의사 의거)",
+      "url": "https://www.i815.or.kr/upload/kr/magazine/magazine/97/event.html",
       "elig": "전국민"
     }
   ]
